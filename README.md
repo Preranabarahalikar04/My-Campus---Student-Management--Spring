@@ -28,6 +28,8 @@ This project demonstrates core Spring concepts such as **IoC (Inversion of Contr
 5. **Search Student** - Search students by name.
 
 ## Project Structure
+```
+
 src/main/java/com/training/
 ├── Main.java
 ├── config/
@@ -38,7 +40,8 @@ src/main/java/com/training/
 │   ├── StudentRepository.java
 │   └── InMemoryStudentRepository.java
 └── service/
-    └── StudentService.javajavascript
+    └── StudentService.java
+```
 - **model** - Contains the `Student` class with fields, constructors, getters, and setters.
 - **repository** - Handles data storage and operations using an in-memory `ArrayList`.
 - **service** - Contains business logic and validation, such as checking duplicate IDs and student existence.
@@ -48,8 +51,9 @@ src/main/java/com/training/
 ## How to Run
 
 Make sure Java and Maven are installed, then run:
-mvn compile exec:javajavascript
-
+```
+mvn compile exec:java
+```
 ## Sample Menu
 --- My Campus - Student Management System ---
 1. Add Student
