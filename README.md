@@ -63,3 +63,21 @@ mvn compile exec:java
 5. Search Student by Name
 6. Exit
 Enter choice:
+```
+--- My Campus - Student Management System ---
+1. Add Student
+2. View All Students
+3. Update Student
+4. Delete Student
+5. Search Student by Name
+6. Exit
+Enter choice:
+```
+
+## Future Improvements
+
+- Build a REST API using Spring Boot
+- Connect with a database using Spring Data JPA
+- Add a web-based frontend
+- Implement automated unit tests
+- Add authentication and authorization
